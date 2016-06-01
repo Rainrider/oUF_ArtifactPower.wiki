@@ -6,8 +6,8 @@ oUF_ArtifactPower displays the artifact power for the player's equipped artifact
 
 ## Options
 
-`.onAlpha` - Alpha value of the widget when it is mouse enabled and hovered. Defaults to 1.  
-`.offAlpha` - Alpha value of the widget when it is mouse enabled and not hovered. Defaults to 1.
+- `.onAlpha` - Alpha value of the widget when it is mouse enabled and hovered. Defaults to 1.  
+- `.offAlpha` - Alpha value of the widget when it is mouse enabled and not hovered. Defaults to 1.
 
 ## Notes
 
