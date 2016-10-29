@@ -1,79 +1,79 @@
- # Element: ArtifactPower
+# Element: ArtifactPower
 
- Handles visibility and updating the artifact power bar.
+Handles visibility and updating the artifact power bar.
 
- ### Widget
+### Widget
 
- `ArtifactPower` - A status bar to represent the artifact power bar.
+`ArtifactPower` - A status bar to represent the artifact power bar.
 
- ### Options
+### Options
 
-   - `.onAlpha` - alpha value of the widget when it is mouse enabled and hovered.
-   - `.offAlpha` - alpha value of the widget when it is mouse enabled and not hovered.
+  - `.onAlpha` - alpha value of the widget when it is mouse enabled and hovered.
+  - `.offAlpha` - alpha value of the widget when it is mouse enabled and not hovered.
 
- ### Notes
+### Notes
 
- `OnEnter` and `OnLeave` handlers to display a tooltip will be set on the widget if it is mouse enabled.
+`OnEnter` and `OnLeave` handlers to display a tooltip will be set on the widget if it is mouse enabled.
 
- ### Examples
+### Examples
 
- ```lua
- -- Position and size
- local ArtifactPower = CreateFrame("StatusBar", nil, self)
- ArtifactPower:SetSize(200, 5)
- ArtifactPower:SetPoint("TOP", self, "BOTTOM")
+```lua
+-- Position and size
+local ArtifactPower = CreateFrame("StatusBar", nil, self)
+ArtifactPower:SetSize(200, 5)
+ArtifactPower:SetPoint("TOP", self, "BOTTOM")
 
- -- Enable the tooltip
- ArtifactPower:EnableMouse(true)
+-- Enable the tooltip
+ArtifactPower:EnableMouse(true)
 
- -- Register with oUF
- self.ArtifactPower = ArtifactPower
- ```
+-- Register with oUF
+self.ArtifactPower = ArtifactPower
+```
 
- ### Callbacks
+### Callbacks
 
- #### `:PreUpdate(event)`
+#### `:PreUpdate(event)`
 
- Called before the element has been updated.
+Called before the element has been updated.
 
- **Arguments**
+**Arguments**
 
-   1. `self`- the ArtifactPower element.
-   2. `event` - the event that triggered the update.
+  1. `self`- the ArtifactPower element.
+  2. `event` - the event that triggered the update.
 
- #### `:PostUpdate(event, show)`
+#### `:PostUpdate(event, show)`
 
- Called after the element has been updated.
+Called after the element has been updated.
 
- **Arguments**
+**Arguments**
 
-   1. `self`- the ArtifactPower element.
-   2. `event`- the event that triggered the update.
-   3. `show`- true if the element is shown, false else.
+  1. `self`- the ArtifactPower element.
+  2. `event`- the event that triggered the update.
+  3. `show`- true if the element is shown, false else.
 
- ### Hooks
+### Hooks
 
- #### `Override(self, ...)`
+#### `Override(self, ...)`
 
- Used to completely override the internal update function. Removing the table key entry will make the element fall-back to its internal function again.
+Used to completely override the internal update function. Removing the table key entry will make the element fall-back to its internal function again.
 
- **Arguments**
+**Arguments**
 
-   1. `self` - the parent of the ArtifactPower widget.
-   2. `...` - the event that triggered the update and the unit that the event was fired for.
+  1. `self` - the parent of the ArtifactPower widget.
+  2. `...` - the event that triggered the update and the unit that the event was fired for.
 
- #### `OnEnter(self)`
+#### `OnEnter(self)`
 
- The OnEnter script handler when the element is mouse enabled.
+The OnEnter script handler when the element is mouse enabled.
 
- **Arguments**
+**Arguments**
 
-   1. `self` - the ArtifactPower element.
+  1. `self` - the ArtifactPower element.
 
- #### `OnLeave(self)`
+#### `OnLeave(self)`
 
- The OnLeave script handler when the element is mouse enabled.
+The OnLeave script handler when the element is mouse enabled.
 
- **Arguments**
+**Arguments**
 
-   1. `self` - the ArtifactPower element.
+  1. `self` - the ArtifactPower element.
