@@ -1,4 +1,5 @@
-oUF_ArtifactPower displays the artifact power for the player's equipped artifact weapon as a status bar.
+# Element: oUF_ArtifactPower
+Displays the artifact power for the player's equipped artifact weapon as a status bar.
 
 ## Widget
 
