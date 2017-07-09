@@ -2,12 +2,13 @@ oUF_ArtifactPower displays the artifact power for the player's equipped artifact
 
 ## Widget
 
-`ArtifactPower` - A status bar to represent the artifact power bar.
+`ArtifactPower` - A status bar to represent the artifact power bar (StatusBar)
 
 ## Options
 
-- `.onAlpha` - Alpha value of the widget when it is mouse enabled and hovered. Defaults to 1.  
-- `.offAlpha` - Alpha value of the widget when it is mouse enabled and not hovered. Defaults to 1.
+- `.onAlpha` - Alpha value of the widget when it is mouse enabled and hovered. Defaults to 1 (number)
+- `.offAlpha` - Alpha value of the widget when it is mouse enabled and not hovered. Defaults to 1 (number)
+- `.tooltipAnchor` - Anchor point for the tooltip. Defaults to 'ANCHOR_BOTTOMRIGHT' (string)
 
 ## Notes
 
@@ -39,12 +40,12 @@ oUF_ArtifactPower displays the artifact power for the player's equipped artifact
 
 The element adds the following keys to the ArtifactPower widget table, which can be used for a custom tooltip or bar text.
  
-- `.name` - the name of the equipped artifact weapon.  
-- `.power` - the current value of the status bar.  
-- `.powerForNextTrait` - the max value of the status bar. Use `powerForNextTrait - power` to calculate the power needed to learn the next trait.  
-- `.totalPower` - the amount of unspent artifact power.  
-- `.numTraitsLearnable` - the amount of artifact traits learnable with the amount of unspent power.  
-- `.traitsLearned` - the number of traits the player has already purchased.  
+- `.name` - the name of the equipped artifact weapon (string)  
+- `.power` - the current value of the status bar (number)
+- `.powerForNextTrait` - the max value of the status bar. Use `powerForNextTrait - power` to calculate the power needed to learn the next trait (number)
+- `.totalPower` - the amount of unspent artifact power (number)
+- `.numTraitsLearnable` - the number of artifact traits that could be purchased with the amount of unspent power (number)
+- `.traitsLearned` - the number of traits the player has already purchased (number) 
 
 ## Example
 
