@@ -6,4 +6,4 @@
 [ArtifactPower.Override](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-override)  
 [ArtifactPower:OnEnter](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onenter)  
 [ArtifactPower:OnLeave](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onleave)  
-[ArtifactPower:OnMouseUp](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-ommouseup)  
+[ArtifactPower:OnMouseUp](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onmouseup)  
