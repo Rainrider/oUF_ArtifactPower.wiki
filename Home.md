@@ -32,36 +32,42 @@ A default texture will be applied if the widget is a `StatusBar` and doesn't hav
 by the layout.
 
 ## Callbacks/Hooks
-
+<a name="artifactpower-preupdate"></a>
 **`:PreUpdate(event)`** - Called before the element has been updated.
 
 1. `self` - the ArtifactPower widget
 2. `event` - the event that triggered the update (string)
+---
+<a name="artifactpower-postupdate"></a>
+**`:PostUpdate(event, isShow)`** - Called after the element has been updated.
 
-**`:PostUpdate(event, show)`** - Called after the element has been updated.
-
-1. `self` - the ArtifactPower widget.  `
+1. `self` - the ArtifactPower widget
 2. `event` - the event that triggered the update (string)
-3. `show` - true if the element is shown, false else (boolean
-
+3. `show` - indicates whether the element is shown (boolean)
+---
+<a name="artifactpower-updatecolor"></a>
 **`:UpdateColor(isUsable)`** - Used to update the widget's color based whether the equipped artifact is usable.
 
 1. `self` - the ArtifactPower widget
 2. `isUsable` - indicates whether the equipped artifact is usable (boolean)
-
+---
+<a name="artifactpower-override"></a>
 **`Override(self, ...)`** - Used to completely override the internal update function.
 
 1. `self` - the parent of the ArtifactPower widget.
 2. `...` - the event that triggered the update and the arguments accompanying it
-
+---
+<a name="artifactpower-onenter"></a>
 **`OnEnter(self)`** - The `OnEnter` script handler when the element is mouse-enabled.
 
 1. `self` - the ArtifactPower widget
-
+---
+<a name="artifactpower-onleave"></a>
 **`OnLeave(self)`** - The `OnLeave` script handler when the element is mouse-enabled.
 
 1. `self` - the ArtifactPower widget
-
+---
+<a name="artifactpower-onmouseup"></a>
 **`OnMouseUp(self)`** - The `OnMouseUp` script handler when the element is mouse-enabled.
 
 1. `self` - the ArtifactPower widget
