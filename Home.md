@@ -52,10 +52,11 @@ by the layout.
 2. `isUsable` - indicates whether the equipped artifact is usable (boolean)
 ---
 <a name="artifactpower-override"></a>
-**`Override(self, ...)`** - Used to completely override the internal update function.
+**`Override(self, event, ...)`** - Used to completely override the internal update function.
 
 1. `self` - the parent of the ArtifactPower widget.
-2. `...` - the event that triggered the update and the arguments accompanying it
+2. `event` - the event that triggered the update (string)
+3. `...` - the arguments accompanying the event
 ---
 <a name="artifactpower-onenter"></a>
 **`OnEnter(self)`** - The `OnEnter` script handler when the element is mouse-enabled.
