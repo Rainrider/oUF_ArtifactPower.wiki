@@ -1,9 +1,9 @@
-## API
+## Callbacks and Hooks
 
-[ArtifactPower:PreUpdate](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-preupdate)  
-[ArtifactPower:PostUpdate](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-postupdate)  
-[ArtifactPower:UpdateColor](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-updatecolor)  
-[ArtifactPower.Override](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-override)  
-[ArtifactPower:OnEnter](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onenter)  
-[ArtifactPower:OnLeave](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onleave)  
-[ArtifactPower:OnMouseUp](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onmouseup)  
+[:PreUpdate](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-preupdate)  
+[:PostUpdate](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-postupdate)  
+[:UpdateColor](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-updatecolor)  
+[.Override](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-override)  
+[:OnEnter](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onenter)  
+[:OnLeave](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onleave)  
+[:OnMouseUp](https://github.com/Rainrider/oUF_ArtifactPower/wiki#artifactpower-onmouseup)  
